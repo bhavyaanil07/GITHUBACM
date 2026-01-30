@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "Student Record Manager" << endl;
+    cout << "Feature: Add student" << endl;
     return 0;
 }
